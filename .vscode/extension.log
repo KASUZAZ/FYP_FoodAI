@@ -1,0 +1,94 @@
+
+======================================================================
+[2026-03-04 11:01:55.697] Arduino Extension 启动 (vunknown)
+  平台: linux x64
+  VS Code: 1.109.5
+  Node: v22.21.1
+======================================================================
+[2026-03-04 11:01:55.699][INFO] 板卡缓存目录: /home/kasuzaz/.config/Code/User/globalStorage/oakiot.vscode-arduino-cli
+[2026-03-04 11:01:55.699][INFO] [BoardListHistory] 已初始化，加载了 0 个板卡记录，0 个端口记录
+[2026-03-04 11:01:55.701][INFO] [BuildOutputWebview] 编译日志缓存路径: /home/kasuzaz/FYP_FoodAI/.vscode/build-output.log
+[2026-03-04 11:01:55.702][INFO] 刷新板卡列表...
+[2026-03-04 11:01:55.702][INFO] 获取板卡列表...
+[2026-03-04 11:01:55.703][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-04 11:01:55.713][INFO] 刷新板卡管理器...
+[2026-03-04 11:01:55.713][INFO] 获取已安装的平台列表...
+[2026-03-04 11:01:55.714][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-04 11:01:55.725][INFO] 获取已安装库列表...
+[2026-03-04 11:01:55.725][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-04 11:01:55.752][INFO] 正在检测 Arduino CLI...
+[2026-03-04 11:01:55.754][INFO] 验证 Arduino CLI 路径: arduino-cli
+[2026-03-04 11:01:55.897][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-04 11:01:55.898][INFO] Arduino CLI 已就绪: arduino-cli
+[2026-03-04 11:01:55.898][INFO] 版本: 1.4.1
+[2026-03-04 11:01:55.898][INFO] 刷新板卡列表...
+[2026-03-04 11:01:55.898][INFO] 获取板卡列表...
+[2026-03-04 11:01:55.899][INFO] 获取板卡列表...
+[2026-03-04 11:01:55.904][INFO] 已创建项目本地 Arduino CLI 配置目录: /home/kasuzaz/FYP_FoodAI/.arduino-cli
+[2026-03-04 11:01:55.905][INFO] 使用全局共享下载目录: /home/kasuzaz/.arduino-cli-shared/downloads
+[2026-03-04 11:01:55.906][INFO] 已创建/更新项目本地 Arduino CLI 配置: /home/kasuzaz/FYP_FoodAI/.arduino-cli/arduino-cli.yaml
+[2026-03-04 11:01:55.907][INFO] 库目录: /home/kasuzaz/FYP_FoodAI/.arduino-cli/user/libraries
+[2026-03-04 11:01:55.907][INFO] 下载目录: /home/kasuzaz/.arduino-cli-shared/downloads
+[2026-03-04 11:01:55.907][INFO] 执行命令: "arduino-cli" --config-dir /home/kasuzaz/FYP_FoodAI/.arduino-cli board list --format json
+[2026-03-04 11:01:55.920][INFO] 使用全局共享下载目录: /home/kasuzaz/.arduino-cli-shared/downloads
+[2026-03-04 11:01:55.921][INFO] 执行命令: "arduino-cli" --config-dir /home/kasuzaz/FYP_FoodAI/.arduino-cli board list --format json
+[2026-03-04 11:01:55.935][INFO] [BoardDiscovery] 启动板卡实时发现...
+[2026-03-04 11:01:55.950][INFO] [BoardDiscovery] 监听进程已启动
+[2026-03-04 11:01:55.950][INFO] 启动时自动更新 Library Index...
+[2026-03-04 11:01:55.957][INFO] Arduino CLI 插件激活完成
+[2026-03-04 11:01:55.958][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-04 11:01:55.962][INFO] 使用全局共享下载目录: /home/kasuzaz/.arduino-cli-shared/downloads
+[2026-03-04 11:01:55.963][INFO] 执行命令: "arduino-cli" --config-dir /home/kasuzaz/FYP_FoodAI/.arduino-cli lib list --format json
+[2026-03-04 11:01:55.977][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-04 11:01:55.978][INFO] 使用全局共享下载目录: /home/kasuzaz/.arduino-cli-shared/downloads
+[2026-03-04 11:01:55.978][INFO] 执行命令: "arduino-cli" --config-dir /home/kasuzaz/FYP_FoodAI/.arduino-cli board list --format json
+[2026-03-04 11:01:55.996][INFO] Arduino CLI 验证成功: v1.4.1
+[2026-03-04 11:01:55.996][INFO] 使用全局共享下载目录: /home/kasuzaz/.arduino-cli-shared/downloads
+[2026-03-04 11:01:55.997][INFO] 执行命令: "arduino-cli" --config-dir /home/kasuzaz/FYP_FoodAI/.arduino-cli core list --format json
+[2026-03-04 11:02:03.722][INFO] 找到 0 个端口
+[2026-03-04 11:02:03.723][INFO] 获取所有已安装的板卡...
+[2026-03-04 11:02:03.723][INFO] 使用全局共享下载目录: /home/kasuzaz/.arduino-cli-shared/downloads
+[2026-03-04 11:02:03.732][INFO] 执行命令: "arduino-cli" --config-dir /home/kasuzaz/FYP_FoodAI/.arduino-cli board listall --format json
+[2026-03-04 11:02:04.606][INFO] 找到 0 个已安装的平台
+[2026-03-04 11:02:05.924][INFO] 找到 0 个已安装的库
+[2026-03-04 11:02:05.924][INFO] 找到 0 个已安装的板卡
+[2026-03-04 11:02:05.925][INFO] 加载了 0 个平台，0 个端口
+[2026-03-04 11:02:06.480][INFO] 找到 0 个端口
+[2026-03-04 11:02:06.481][INFO] 获取所有已安装的板卡...
+[2026-03-04 11:02:06.481][INFO] 使用全局共享下载目录: /home/kasuzaz/.arduino-cli-shared/downloads
+[2026-03-04 11:02:06.482][INFO] 执行命令: "arduino-cli" --config-dir /home/kasuzaz/FYP_FoodAI/.arduino-cli board listall --format json
+[2026-03-04 11:02:08.105][INFO] 找到 0 个已安装的板卡
+[2026-03-04 11:02:08.105][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-04 11:02:08.106][INFO] 找到 0 个端口
+[2026-03-04 11:02:08.106][INFO] 获取所有已安装的板卡...
+[2026-03-04 11:02:08.107][INFO] 使用全局共享下载目录: /home/kasuzaz/.arduino-cli-shared/downloads
+[2026-03-04 11:02:08.107][INFO] 执行命令: "arduino-cli" --config-dir /home/kasuzaz/FYP_FoodAI/.arduino-cli board listall --format json
+[2026-03-04 11:02:11.008][INFO] 找到 0 个已安装的板卡
+[2026-03-04 11:02:11.009][INFO] 加载了 0 个平台，共 0 个板卡
+[2026-03-04 11:05:02.898][FATAL] [Global] 未捕获的异常: e is not iterable
+
+TypeError: e is not iterable
+    at fSe.setItems (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:19954)
+    at iu._computeFn (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:19693)
+    at iu._recompute (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:11922)
+    at iu.get (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:11256)
+    at iu.reportChanges (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:497)
+    at gSe.endUpdate (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:19452)
+    at s$t (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:19170)
+    at iu.recomputeInitiallyAndOnChange (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:1092)
+    at X1.init (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:2537:1822)
+  Stack: Error: e is not iterable
+
+TypeError: e is not iterable
+    at fSe.setItems (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:19954)
+    at iu._computeFn (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:19693)
+    at iu._recompute (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:11922)
+    at iu.get (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:11256)
+    at iu.reportChanges (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:497)
+    at gSe.endUpdate (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:19452)
+    at s$t (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:19170)
+    at iu.recomputeInitiallyAndOnChange (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1060:1092)
+    at X1.init (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:2537:1822)
+    at Timeout._onTimeout (/home/kasuzaz/.vscode/extensions/github.copilot-chat-0.37.9/dist/extension.js:1022:12)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)

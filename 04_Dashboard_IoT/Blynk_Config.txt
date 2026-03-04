@@ -1,0 +1,1 @@
+enarai Pin Maya (Virtual Pins) untuk rujukan:V1: Paparan Berat (Gram) V2: Nama Makanan (String) V3: Jumlah Kalori (kcal) 
